@@ -48,3 +48,8 @@ DriveSnap can classify drives by the clock — trips during your working day as
 business, trips outside it as personal. Both rules are off until you turn them
 on, and every drive decided this way is marked so you can review it. Find it in
 Settings → Work hours.
+
+## More from the maker
+- [DriveSnap on duneapps.com](https://duneapps.com/drivesnap/)
+- Free tools: [mileage deduction calculator 2026](https://duneapps.com/tools/mileage-deduction-calculator/) (72.5¢ to 30 June, 76¢ from 1 July) · [printable mileage log](https://duneapps.com/templates/mileage-log/)
+- Guides: [IRS mileage log requirements](https://duneapps.com/posts/irs-mileage-log-requirements.html) · [IRS mileage rate 2026](https://duneapps.com/posts/irs-mileage-rate-2026.html)
